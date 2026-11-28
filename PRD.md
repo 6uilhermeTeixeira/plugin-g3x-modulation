@@ -26,10 +26,9 @@ interface e resultado sonoro não definem o G3X.
 - Garantir bypass sem clique, saída finita, latência correta e tempo real.
 - Avaliar qualidade por medidas e escuta nivelada, além de validadores.
 
-## 3. Controles públicos propostos
+## 3. Controles públicos da versão 0.1
 
-As faixas são hipóteses G3X. Devem ser fechadas antes do primeiro beta, quando
-os IDs se tornam contrato de compatibilidade.
+Os IDs, faixas e padrões da versão 0.1 estão fixados no [contrato de parâmetros](docs/PARAMETER_CONTRACT.md). Alterações futuras exigem migração explícita do estado.
 
 - Modo Chorus, Flanger ou Phaser; rate de 0,02 a 10 Hz ou divisão sincronizada ao host.
 - Depth de 0 a 100%, feedback de -90 a +90%, stereo width de 0 a 200%.
@@ -92,3 +91,11 @@ nomes acessíveis. A arte e composição serão G3X originais.
 - [Registro de origem e SHA-256](docs/references/README.md)
 
 Consultadas em 28 de novembro de 2026.
+
+## Critérios locais de preparação beta (28/11/2026)
+
+- Três programas: Default e dois presets G3X documentados no [contrato de parâmetros](docs/PARAMETER_CONTRACT.md).
+- Latência declarada: 0 samples. O alinhamento deve continuar correto em todos os modos.
+- Meta provisória de motor DSP nesta VM: até 5% de um núcleo na varredura Release de 44,1/48/96 kHz, 64/256/1024 amostras e mono/estéreo. Pior caso medido: 1.02%.
+- Gates de formato: CTest Debug/Release, pluginval strictness 5, Steinberg Validator e CI Windows Release.
+- Validação em FL Studio, escuta e revisão manual da interface permanecem necessárias para distribuição beta.

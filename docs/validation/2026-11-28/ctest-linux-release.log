@@ -1,0 +1,9 @@
+Test project /home/ai-agent/plugins-audio/plugin-g3x-modulation/build-dsp-release
+    Start 1: modulationSweep
+1/2 Test #1: modulationSweep ..................   Passed    0.23 sec
+    Start 2: G3XModulationDSP
+2/2 Test #2: G3XModulationDSP .................   Passed    0.14 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.36 sec
