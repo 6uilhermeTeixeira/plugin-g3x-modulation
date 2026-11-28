@@ -19,6 +19,7 @@ private:
  std::array<float,2> feedbackState_{};
  std::array<std::array<float,4>,2> apInput_{},apOutput_{};
  std::size_t cursor_{};
+ int currentMode_{-1}, previousMode_{}, modeFadeRemaining_{}, modeFadeLength_{};
  double rate_{48000},bpm_{120},phase_{};
 };
 }
