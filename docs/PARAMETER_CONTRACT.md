@@ -24,7 +24,7 @@ Presets de fábrica: Default, Wide Chorus, Moving Phaser. Cada preset parte dos 
 
 Latência declarada: **0 samples**.
 
-Varredura DSP em Release: 44,1/48/96 kHz, blocos 64/256/1024, mono/estéreo e sinais com silêncio, impulso, DC, seno, NaN e Inf. Maior uso medido: **1.02% de um núcleo** nesta VM. A medida cobre apenas o motor DSP, sem custo de host, e deve ser repetida no equipamento de release.
+Varredura DSP em Release: 44,1/48/96 kHz, blocos 64/256/1024, mono/estéreo e sinais com silêncio, impulso, DC, seno, ruído, extremos, NaN/Inf e parâmetros finitos fora da faixa. Maior uso medido: **0.96% de um núcleo** nesta VM. A medida cobre apenas o motor DSP, sem custo de host, e deve ser repetida no equipamento de release.
 
 Pico RSS do processo de varredura nesta VM: **4.4 MiB** (inclui runtime e processo).
 
