@@ -28,7 +28,7 @@ if(G3X_BUILD_PLUGIN)
   target_include_directories(G3XModulation PRIVATE src)
   target_compile_definitions(G3XModulation PUBLIC
     JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
-  target_link_libraries(G3XModulation PRIVATE G3XModulationDSP juce::juce_audio_processors)
+  target_link_libraries(G3XModulation PRIVATE G3XModulationDSP juce::juce_audio_utils)
 endif()
 if(G3X_BUILD_TESTS)
   enable_testing()
